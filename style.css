@@ -580,3 +580,6 @@ ol.plain-n li{font-size:17px}
 
 .hero-fig img{display:block;width:100%;max-width:380px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;border:1px solid #cfd5d0}
 @media (max-width:900px){.hero-fig img{max-width:320px}}
+
+.ansp{padding-block:clamp(56px,7vw,110px)}.ansp .grid{align-items:center;row-gap:32px}.ansp-p{grid-column:1/6}.ansp-t{grid-column:7/13}.ansp-p img{display:block;width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}.ansp-t h2{margin-bottom:12px}
+@media (max-width:900px){.ansp-p,.ansp-t{grid-column:1/-1}.ansp-p img{max-width:320px}}
