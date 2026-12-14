@@ -575,3 +575,5 @@ ol.plain-n li{font-size:17px}
 .f input:user-invalid{border-color:#9B1C1C;border-width:2px}
 .fm-note{margin-top:18px;max-width:52ch}
 @media (max-width:900px){.fm-l,.fm-r{grid-column:1/-1}.fm-r{margin-top:28px}}
+
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
