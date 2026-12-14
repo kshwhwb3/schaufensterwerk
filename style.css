@@ -270,7 +270,7 @@ ul.checks li::before{content:"";position:absolute;left:0;top:5px;width:22px;heig
 .std-l h2{margin-bottom:24px;font-size:clamp(2rem,1.2rem + 2.6vw,3.4rem)}
 .std-l .small{color:#AEB6B8}
 .std-list{grid-column:6/13;counter-reset:s}
-.std-list li{display:grid;grid-template-columns:56px 1fr;column-gap:20px;padding-block:24px;border-top:1px solid #3B444A}
+.std-list li{display:block;padding-block:24px;border-top:1px solid #3B444A}
 .std-list li:last-child{border-bottom:1px solid #3B444A}
 .std-list h3{font-size:1.35rem;margin-bottom:6px;font-weight:500}
 .std-list p{margin:0;color:#C9CFCF;font-size:16.5px}
@@ -577,3 +577,6 @@ ol.plain-n li{font-size:17px}
 @media (max-width:900px){.fm-l,.fm-r{grid-column:1/-1}.fm-r{margin-top:28px}}
 
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+
+.hero-fig img{display:block;width:100%;max-width:380px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;border:1px solid #cfd5d0}
+@media (max-width:900px){.hero-fig img{max-width:320px}}
