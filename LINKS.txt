@@ -1,0 +1,18 @@
+Crawler-Ergebnis http://127.0.0.1:8765
+Seiten besucht: 11
+Interne Links/Ressourcen geprueft (ohne mailto/tel): 299, mailto/tel: 35
+Anker geprueft: 35
+Kaputt/auffaellig: 0
+
+URLs:
+  200  /
+  200  /404.html
+  200  /beispiele/
+  200  /betreuung/
+  200  /datenschutz/
+  200  /faq/
+  200  /impressum/
+  200  /kontakt/
+  200  /leistungen/
+  200  /vorgehen/
+  200  /was-wir-pruefen/
