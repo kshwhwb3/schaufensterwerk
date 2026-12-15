@@ -348,3 +348,17 @@ p,dd,li,.lead{text-wrap:pretty}
 .imp{margin:0}.imp>div{padding:1.1rem 0;border-top:1px solid var(--line-2)}.imp dt{font-weight:600;margin-bottom:.35rem}.imp dd{margin:0;color:var(--ink-2)}
 @media (max-width:900px){.legal .wrap.grid{grid-template-columns:1fr;gap:1.5rem}.legal .toc{position:static}}
 address{font-style:normal}
+
+.mq-btn{display:inline-grid;place-items:center;width:1.75rem;height:1.75rem;padding:0;border-radius:50%;vertical-align:middle;color:var(--ink-3)}
+.mq-btn svg{fill:currentColor}
+.mq-btn .i-play{display:none}
+.band.paused .mq-btn .i-pause{display:none}.band.paused .mq-btn .i-play{display:inline}
+.mq-btn:hover{color:var(--blue);border-color:var(--blue)}
+/* marco de la foto (igual que en la web en vivo) */
+.person-p{background:none}
+.person-p picture{display:block;position:relative;padding:12px;background:#fff;border:1px solid rgba(17,19,26,.10);box-shadow:0 24px 48px -24px rgba(17,19,26,.35),0 2px 6px rgba(17,19,26,.06)}
+.person-p picture::after{content:"";position:absolute;z-index:-1;left:18px;top:18px;right:-18px;bottom:-18px;border:1px solid var(--blue);opacity:.55}
+.person-p img{border-radius:0}
+.person{border:0;box-shadow:none;background:none;padding:0;isolation:isolate}
+@media (max-width:767px){.person-p picture::after{left:12px;top:12px;right:-12px;bottom:-12px}.person-p{margin-right:12px}}
+.person-p picture{max-width:440px}
