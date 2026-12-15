@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://schaufensterwerk.de/sitemap.xml
+Disallow: /vorschau-8fdcfd9a/
