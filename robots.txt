@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /vorschau-8fdcfd9a/
 
 Sitemap: https://schaufensterwerk.de/sitemap.xml
-Disallow: /vorschau-8fdcfd9a/
