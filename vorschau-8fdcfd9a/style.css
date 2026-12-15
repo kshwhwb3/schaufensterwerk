@@ -1,7 +1,7 @@
 /* Schaufensterwerk v4 */
-@font-face{font-family:"Hanken Grotesk";src:url(/vorschau-8fdcfd9a/fonts/hanken-grotesk/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:"Hanken Grotesk";src:url(/vorschau-8fdcfd9a/fonts/hanken-grotesk/hanken-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:"Hanken Grotesk";src:url(/vorschau-8fdcfd9a/fonts/hanken-grotesk/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/vorschau-8fdcfd9a/fonts/hanken-grotesk/hanken-grotesk-latin-400-normal.woff2?v=b53c9b1db2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/vorschau-8fdcfd9a/fonts/hanken-grotesk/hanken-grotesk-latin-500-normal.woff2?v=4b14b5c9f1) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/vorschau-8fdcfd9a/fonts/hanken-grotesk/hanken-grotesk-latin-600-normal.woff2?v=a16cd99a8d) format("woff2");font-weight:600 700;font-display:swap}
 :root{
   --blue:#2336C8;--blue-h:#1B2BA3;--blue-d:#141F7A;--blue-50:#F4F6FD;--blue-100:#E6EAFA;
   --ink:#0F1535;--ink-2:rgba(15,21,53,.72);--ink-3:rgba(15,21,53,.64);
