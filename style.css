@@ -583,3 +583,7 @@ ol.plain-n li{font-size:17px}
 
 .ansp{padding-block:clamp(56px,7vw,110px)}.ansp .grid{align-items:center;row-gap:32px}.ansp-p{grid-column:1/6}.ansp-t{grid-column:7/13}.ansp-p img{display:block;width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%}.ansp-t h2{margin-bottom:12px}
 @media (max-width:900px){.ansp-p,.ansp-t{grid-column:1/-1}.ansp-p img{max-width:320px}}
+.ansp-p picture{display:block;position:relative;width:100%;max-width:400px;padding:12px;background:#fff;border:1px solid rgba(17,19,26,.10);box-shadow:0 24px 48px -24px rgba(17,19,26,.35),0 2px 6px rgba(17,19,26,.06)}
+.ansp-p picture::after{content:"";position:absolute;z-index:-1;left:18px;top:18px;right:-18px;bottom:-18px;border:1px solid var(--accent);opacity:.55}
+.ansp-p picture img{max-width:none}
+@media (max-width:900px){.ansp-p picture{max-width:320px}.ansp-p picture::after{left:12px;top:12px;right:-12px;bottom:-12px}}
