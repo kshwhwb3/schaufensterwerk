@@ -1,0 +1,14 @@
+# Schaufensterwerk
+
+> Schaufensterwerk baut neue Websites für kleine Betriebe in Deutschland (Handwerk, Gastronomie, Praxen, Läden und Dienstleister vor Ort) und betreut sie danach gegen eine monatliche Pauschale: Hosting, Änderungen und Technik. Den ersten Entwurf sehen Betriebe kostenlos, bevor sie sich entscheiden.
+
+Inhaber: Tim Helmes. Kontakt: tim@schaufensterwerk.de
+
+## Seiten
+- [Leistungen](https://schaufensterwerk.de/leistungen/): was wir bauen und was dazugehört
+- [Ablauf](https://schaufensterwerk.de/vorgehen/): vom kostenlosen Entwurf bis zur fertigen Seite
+- [Was wir prüfen](https://schaufensterwerk.de/was-wir-pruefen/): worauf wir bei bestehenden Websites achten
+- [Betreuung](https://schaufensterwerk.de/betreuung/): Pflege nach dem Start
+- [Beispiele](https://schaufensterwerk.de/beispiele/): Beispielentwürfe für verschiedene Branchen
+- [FAQ](https://schaufensterwerk.de/faq/): häufige Fragen
+- [Kontakt](https://schaufensterwerk.de/kontakt/): Entwurf anfragen

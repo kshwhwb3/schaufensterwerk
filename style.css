@@ -280,7 +280,7 @@ p{margin:0 0 1em}
 .hero-stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3.5rem;background:linear-gradient(180deg,rgba(255,255,255,0),#fff);pointer-events:none}
 .faq-in>.hg,.grid>.fm-l{position:sticky;top:7rem;align-self:start}
 p,dd,li,.lead{text-wrap:pretty}
-.mq-track span{color:rgba(15,21,53,.5)}
+.mq-track span{color:#6b6e7e}
 .mq-track span::after{opacity:.5}
 .foot-a .mark{display:block;margin-bottom:.75rem}
 .foot-addr .nw{white-space:nowrap}
