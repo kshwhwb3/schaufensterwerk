@@ -53,6 +53,9 @@ p{margin:0 0 1em}
 .head-in{display:flex;align-items:center;gap:2rem;height:4.75rem}
 .mark{font-size:1.375rem;font-weight:600;letter-spacing:-.03em;color:var(--ink);text-decoration:none;margin-right:auto}
 .mark b{font-weight:600;color:var(--blue)}
+.head-in .mark{font-size:1.8rem;line-height:1;white-space:nowrap}
+@media (max-width:991px){.head-in .mark{font-size:1.55rem}}
+@media (max-width:380px){.head-in .mark{font-size:1.4rem}}
 .nav{display:flex;gap:.25rem;align-items:center}
 .nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.9688rem;padding:.5rem .8rem;border-radius:var(--r-s);transition:background .15s,color .15s}
 .nav a:hover{background:var(--blue-50);color:var(--blue)}
