@@ -363,3 +363,7 @@ address{font-style:normal}
 @media (max-width:767px){.person-p picture::after{left:12px;top:12px;right:-12px;bottom:-12px}.person-p{margin-right:12px}}
 .person-p picture{max-width:440px}
 .kp img,.cl-foto{object-position:50% 50%}
+/* 16/12 Tim: marco negro elegante en la foto (sustituye el marco blanco con línea azul) */
+.person-p picture{padding:10px;background:#0f1115;border:0;box-shadow:0 28px 56px -28px rgba(17,19,26,.55)}
+.person-p picture::after{content:none}
+@media (max-width:767px){.person-p{margin-right:0}}
